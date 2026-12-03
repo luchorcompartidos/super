@@ -1,0 +1,13 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "Precios Claros - SEPA (datos.produccion.gob.ar)",
+ "recurso": "local",
+ "productos": 79551,
+ "filas": 14678727,
+ "archivos": 1895,
+ "zonas": 8,
+ "sucursales": 272,
+ "sucursales_con_precios": 269,
+ "nombres": 51246,
+ "omitidos": []
+}
